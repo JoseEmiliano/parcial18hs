@@ -13,5 +13,5 @@ Para resolver este problema se deberán aplicar los conceptos trabajados en clas
  encapsulamiento, herencia, interfaces, listas y métodos.
  
  
- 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
+ 
  

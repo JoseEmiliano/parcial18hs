@@ -2,10 +2,10 @@ package ar.com.unpaz.model;
 
 public class Cuenta {
 	
-	private String titular;
-	private int idcuenta;
-	private double saldo;
-	private String tipoMoneda;
+	protected String titular;
+	protected int idcuenta;
+	protected double saldo;
+	protected String tipoMoneda;
 	
 	
 	public Cuenta(String titular, int idcuenta, double saldo, String tipoMoneda) {

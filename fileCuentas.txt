@@ -1,4 +1,4 @@
 Jose Nunez , 123456, 100.000 , pesos
 Carlos Lopez , 123454, 50.000 , pesos
 Juan Mendoza, 122345, 350.000, dolares
-Susana Gomez, 456554, -500, pesos
+Susana Gomez, 456554, 500, pesos
