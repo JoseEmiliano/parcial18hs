@@ -1,0 +1,17 @@
+Parte 2 – Práctica guiada (1h 20 min aprox)
+
+Un ejercicio tipo mini sistema, pero acotado (clave para que lleguen).
+Parte práctica
+
+Enunciado
+
+Una entidad bancaria necesita desarrollar un sistema en consola para administrar cuentas corrientes de sus clientes.
+
+El sistema deberá permitir registrar cuentas, buscarlas, eliminarlas, listar la información cargada y
+ realizar operaciones sobre ellas. 
+Para resolver este problema se deberán aplicar los conceptos trabajados en clase: clases, objetos,
+ encapsulamiento, herencia, interfaces, listas y métodos.
+ 
+ 
+ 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
+ 
